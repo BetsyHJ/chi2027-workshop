@@ -4,7 +4,10 @@ A plain static site (HTML + CSS + a little JS) with no build step. It can be hos
 
 ```
 CHI 2027/
-├── index.html            ← all page content lives here
+├── index.html            ← home: hero, About, Themes, Format, Accessibility & Contact
+├── call-for-papers/      ← index.html: what to submit, review, important dates
+├── program/              ← index.html: session schedule, expected outcomes
+├── organizers/           ← index.html: organizer cards
 ├── assets/css/style.css  ← colors and layout (theme variables at the top)
 ├── assets/js/main.js     ← mobile menu and nav highlighting
 ├── assets/img/           ← favicon, organizer photos, social image
@@ -12,6 +15,11 @@ CHI 2027/
 ```
 
 ## Editing content
+
+- **The header and footer are copied into all four pages.** When you change the nav, the brand, or the footer,
+  make the same change in `index.html`, `call-for-papers/index.html`, `program/index.html`, and `organizers/index.html`.
+  Pages in subfolders link to shared files with `../` (e.g. `../assets/css/style.css`, `../#about`).
+- After editing CSS or JS, bump the `?v=…` query on their links in all four pages so browsers fetch the new file.
 
 - Every placeholder is wrapped in `<span class="tbd">…</span>` and shows with an orange dashed underline.
   Replace the text and remove the span. Search for `tbd` to find what's left.
@@ -31,9 +39,9 @@ python3 -m http.server 8000
 
 ## Publishing on GitHub Pages
 
-1. Create a GitHub repository (e.g. `human-agent-chi2027`) and push the contents of this folder to it.
+1. The site lives in the repository `BetsyHJ/chi2027-workshop`; push to `main` to update it.
 2. Go to repo **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, select `main` / `(root)`.
-3. The site goes live at `https://<user-or-org>.github.io/<repo>/`.
+3. The site is live at https://betsyhj.github.io/chi2027-workshop/.
 
 ## Connecting the domain human-agent.co (after buying it)
 
