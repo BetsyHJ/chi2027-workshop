@@ -219,22 +219,10 @@ strong { color: var(--ink); font-weight: 700; }
 .theme:nth-child(even) .theme-figure { order: -1; }
 .theme-num { margin: 0 0 10px; font-weight: 800; font-size: 1rem; color: var(--coral); letter-spacing: .02em; }
 .theme h3 { font-size: clamp(1.6rem, 2.6vw, 2.25rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.15; margin: 0 0 20px; }
-.theme-desc { font-size: 1.05rem; margin: 0 0 32px; }
+.theme-desc { font-size: 1.15rem; margin: 0; }
 .theme-figure { margin: 0; }
 .theme-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
 
-.feature-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 30px; }
-.feature-list li { display: grid; grid-template-columns: 64px 1fr; gap: 22px; align-items: start; }
-.feature-icon {
-  width: 64px; height: 64px; border-radius: 16px; background: var(--gray);
-  display: grid; place-items: center;
-}
-.feature-icon svg { width: 28px; height: 28px; fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.theme-questions { gap: 18px; }
-.theme-questions li { grid-template-columns: 52px 1fr; gap: 18px; align-items: center; }
-.theme-questions .feature-icon { width: 52px; height: 52px; border-radius: 14px; }
-.theme-questions .feature-icon svg { width: 24px; height: 24px; }
-.theme-questions p { margin: 0; font-weight: 600; color: var(--ink); line-height: 1.45; }
 
 /* Format tiles (colored blocks, as on EmpathiCH) */
 .tile-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
