@@ -209,11 +209,13 @@ strong { color: var(--ink); font-weight: 700; }
   display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap;
   margin: -24px auto 72px; text-align: center; font-size: .95rem; color: var(--muted);
 }
-.draft-note span {
+.draft-note span,
+.pill {
   padding: 5px 12px; border-radius: 999px; border: 1.5px dashed rgba(232, 97, 60, .75);
   background: rgba(232, 97, 60, .1); color: #b4431f; font-weight: 700; font-size: .8rem;
   letter-spacing: .06em; text-transform: uppercase;
 }
+.pill { display: inline-block; margin-right: 10px; vertical-align: 2px; line-height: 1.3; }
 .theme-list { display: grid; gap: 112px; }
 .theme { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
 .theme:nth-child(even) .theme-figure { order: -1; }
