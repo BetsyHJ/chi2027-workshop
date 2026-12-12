@@ -321,6 +321,7 @@ strong { color: var(--ink); font-weight: 700; }
 /* Accessibility & contact */
 .info-grid { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 24px; }
 .info-card .dash-list { margin: 12px 0 0; }
+.info-card a[href^="mailto:"] { white-space: nowrap; }
 .info-card { background: var(--gray); border-radius: var(--radius); padding: 40px 42px; }
 .info-card h2 { font-size: 1.8rem; font-weight: 800; }
 .info-card p { margin: 0; }
