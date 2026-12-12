@@ -40,16 +40,11 @@ python3 -m http.server 8000
 ## Publishing on GitHub Pages
 
 1. The site lives in the repository `BetsyHJ/chi2027-workshop`; push to `main` to update it.
-2. Go to repo **Settings → Pages → Build and deployment**, choose **Deploy from a branch**, select `main` / `(root)`.
-3. The site is live at https://betsyhj.github.io/chi2027-workshop/.
+2. Pages deploys from the `main` branch, `(root)` folder.
+3. The site is live at https://human-agent.co/ (the old address https://betsyhj.github.io/chi2027-workshop/ redirects there).
 
-## Connecting the domain human-agent.co (after buying it)
+## Domain human-agent.co
 
-1. In the repo, **Settings → Pages → Custom domain**, enter `human-agent.co` and save. GitHub adds a `CNAME` file for you.
-2. At your domain registrar, add these DNS records:
-   - `A` records for `@` pointing to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - `CNAME` record for `www` pointing to `<user-or-org>.github.io`
-3. Once DNS has propagated (from a few minutes up to 24h), tick **Enforce HTTPS**.
-
-Check GitHub's current docs before step 2, in case the IPs have changed:
-https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
+- The `CNAME` file in the repo root holds the custom domain. Do not delete it.
+- DNS (managed by Jie at the registrar): four `A` records for `@` pointing to `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`; a `CNAME` record for `www` pointing to `betsyhj.github.io`; and a `TXT` record `_github-pages-challenge-BetsyHJ` that verifies the domain under the BetsyHJ account.
+- GitHub's docs: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site
